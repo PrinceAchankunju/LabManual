@@ -32,7 +32,7 @@ Write and execute foundational Python programs demonstrating: (1) Hello World, (
 
 <img width="380" height="130" alt="image" src="https://github.com/user-attachments/assets/33db3b41-6ab9-4e09-8cd1-ad457d3800e2" />
 
-
+Link to Lab File [Colab Link](https://drive.google.com/file/d/1ilnJ836Jw8UFVGEix09dxj2is-GlKpJM/view?usp=sharing)
 
 
 ### Result and Discussion
